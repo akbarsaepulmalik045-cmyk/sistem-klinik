@@ -52,7 +52,7 @@ Python 3.12, Flask 3.1.1, SQLite, HTML/CSS + Jinja2, Docker, dan Docker Compose.
 ### 1. Clone repository
 
 ```bash
-git clone https://github.com/<username>/<nama-repo>.git
+git clone https://github.com/akbarsaepulmalik045-cmyk/sistem-klinik.git
 cd <nama-repo>
 ```
 
