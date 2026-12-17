@@ -1,0 +1,12 @@
+# Secret & konfigurasi lokal
+.env
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Database lokal
+data/
+*.db

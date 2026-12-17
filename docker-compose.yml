@@ -1,0 +1,17 @@
+services:
+  klinik:
+    build: .
+    image: sistem-klinik-secure:1.0
+    container_name: sistem-klinik
+    ports:
+      - "5000:5000"
+    env_file: [.env]
+    volumes:
+      - klinik_data:/app/data
+    read_only: true
+    tmpfs: [/tmp]
+    security_opt: [no-new-privileges:true]
+    cap_drop: [ALL]
+    restart: unless-stopped
+volumes:
+  klinik_data:
