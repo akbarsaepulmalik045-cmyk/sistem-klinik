@@ -168,7 +168,3 @@ docker inspect sistem-klinik --format "{{.HostConfig.ReadonlyRootfs}}"   # true
 - Server menggunakan server bawaan Flask; untuk produksi gunakan Gunicorn di belakang reverse proxy HTTPS.
 - Belum ada `HEALTHCHECK` dan batas sumber daya (memory/PID) pada container.
 - Pemindaian kerentanan image (Trivy/Docker Scout) dan backup database terjadwal belum dilakukan.
-
-## Penulis
-
-[Nama Lengkap] ([NIM]) - Program Studi Teknik Informatika, STT Wastukancana, Purwakarta.
